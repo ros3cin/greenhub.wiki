@@ -3,7 +3,7 @@ The main package is called greenhub. Inside it you are going to find the package
 Currently, the structure is:
 
     `-- greenhub         # main package
-        |-- events       
+        |-- events       # whenever there is communication between front and back end, a new class is created here
         |-- fragments    # contains de behavior of the visual content
         |-- managers     # anything that has nothing to do with the visual content
         |   |-- sampling # contains code related to the sampling of data
