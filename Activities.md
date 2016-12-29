@@ -1,0 +1,1 @@
+Below follows a brief description of the current activities of the app.
