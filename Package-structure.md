@@ -7,7 +7,7 @@ Currently, the structure is:
         |-- fragments    # contains the behavior of the visual content
         |-- managers     # anything that has nothing to do with the visual content
         |   |-- sampling # contains code related to the sampling of data
-        |   `-- storage  # contains old database classes, should be removed in the future
+        |   `-- storage  # contains the GreenHubDb database class that helps handling the Realm database
         |-- models       # here we have classes that serve as recipient for the collected data
         |   |-- data     # contains classes that compose the final collection of information
         |   `-- ui       # here we find auxiliary classes for the UI
